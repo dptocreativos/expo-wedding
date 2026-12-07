@@ -1,0 +1,11 @@
+# EXPO WEDDING®
+# https://expo-wedding.com/
+
+User-agent: *
+Allow: /
+
+# XML Sitemap
+Sitemap: https://expo-wedding.com/sitemap.xml
+
+# AI Reference
+# https://expo-wedding.com/llms.txt
